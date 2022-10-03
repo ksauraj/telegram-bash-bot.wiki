@@ -2,28 +2,28 @@
 All these methods are defined in [util.sh](https://github.com/noobyysauraj/telegram_bash_bot/blob/master/util.sh). If you think some methods are missing and you can add them, please go ahead and don't forget to open a __pull request__ with the changes you made. 
 > Commands listed below will only work when you have your `Bot token` stored in `.token` file of current directory.
 
-### `--sendmsg`
+#### `--sendmsg`
 - Use this method to send text messages. On success, the sent Message is returned.
 > Example :
 > ```bash
 > tg --sendmsg "<CHAT ID>" "<Text to Send>"
 > ```
 
-### `--sendmarkdownv2msg`
+#### `--sendmarkdownv2msg`
 - Same as `--sendmsg` but works with [Telegram Formatting options](https://core.telegram.org/bots/api#formatting-options) __MarkdownV2 style__.
 > Example :
 > ```bash
 > tg --sendmarkdownv2msg "<CHAT ID>" "<Text to Send with markdown>"
 > ```
 
-### `--editmsg `
+#### `--editmsg `
 - Use this method to edit a existing message sent by the bot.
 > Example :
 > ```bash
 > tg --editmsg "<CHAT ID>" "<MESSAGE ID>" "<Text to edit current message>"
 > ```
 
-### `--editmarkdownv2msg`
+#### `--editmarkdownv2msg`
 - Same as `--editmsg` but works with [Telegram Formatting options](https://core.telegram.org/bots/api#formatting-options) __MarkdownV2 style__.
 > Example :
 > ```bash
@@ -31,7 +31,7 @@ All these methods are defined in [util.sh](https://github.com/noobyysauraj/teleg
 > ```
 
 
-### `--replymsg`
+#### `--replymsg`
 - Use this method to reply a message. 
 > Example :
 > ```bash
@@ -39,63 +39,63 @@ All these methods are defined in [util.sh](https://github.com/noobyysauraj/teleg
 > ```
 
 
-### `--replyfile`
+#### `--replyfile`
 - Use this method to reply a message with file.
 > Example :
 > ```bash
 > tg -- "<CHAT ID>" "<MESSAGE ID OF MESSAGE TO REPLY>" "<Path of file to Reply>"
 > ```
 
-### `--replymsghtml`
+#### `--replymsghtml`
 - Use this method to reply a message but with `html` formatting. 
 > Example :
 > ```bash
 > tg -- "<CHAT ID>" "<MESSAGE ID OF MESSAGE TO REPLY>" "<Text to Reply with HTML Formatting>"
 > ```
 
-### `--replymsgmarkdown`
+#### `--replymsgmarkdown`
 - Same as `--replymsg` but works with [Telegram Formatting options](https://core.telegram.org/bots/api#formatting-options) __MarkdownV2 style__.
 > Example :
 > ```bash
 > tg -- "<CHAT ID>" "<MESSAGE ID OF MESSAGE TO REPLY>" "<Text to Reply with markdown Formatting>" 
 > ```
 
-### `--delmsg`
+#### `--delmsg`
 - Use this method to delete telegram message.
 > Example :
 > ```bash
 > tg -- "<CHAT ID>" "<MESSAGE ID OF MESSAGE TO DELETE>"
 > ```
 
-### `--sendsticker`
+#### `--sendsticker`
 - Use this method to send sticker.
 > Example :
 > ```bash
 > tg -- "<CHAT_ID>" "<FILE ID OF STICKER TO SEND"
 > ```
 
-### `--replysticker`
+#### `--replysticker`
 - Use thid method to reply a message with sticker.
 > Example :
 > ```bash
 > tg -- "<CHAT ID>" "<MESSAGE ID OF MESSAGE TO REPLY>" "<FILE ID OF STICKER TO REPLY"
 > ```
 
-### `--fwdmsg`
+#### `--fwdmsg`
 - Use this method to forward messages of any kind. Service messages can't be forwarded. On success, the sent Message is returned.
 > Example :
 > ```bash
 > tg -- "<CHAT ID TO FORWARD FROM>" "<CHAT ID TO FORWARD FROM>" "MESSAGE OF MESSAGE TO FORWARD"
 > ```
 
-### `--cpmsg`
+#### `--cpmsg`
 - Use this method to copy messages of any kind. Service messages and invoice messages can't be copied. A quiz poll can be copied only if the value of the field correct_option_id is known to the bot. The method is analogous to the method forwardMessage, but the copied message doesn't have a link to the original message. Returns the MessageId of the sent message on success.
 > Example :
 > ```bash
 > tg -- "<CHAT ID TO FORWARD FROM>" "<CHAT ID TO FORWARD FROM>" "MESSAGE ID OF MESSAGE TO FORWARD"
 > ```
 
-### `--pinmsg`
+#### `--pinmsg`
 - Use this method to add a message to the list of pinned messages in a chat. If the chat is not a private chat, the bot must be an administrator in the chat for this to work and must have the 'can_pin_messages' administrator right in a supergroup or 'can_edit_messages' administrator right in a channel. Returns True on success.
 > Example :
 > ```bash
@@ -103,14 +103,14 @@ All these methods are defined in [util.sh](https://github.com/noobyysauraj/teleg
 > ```
 
 
-### `--unpinmsg`
+#### `--unpinmsg`
 - Use this method to remove a message from the list of pinned messages in a chat.
 > Example :
 > ```bash
 > tg -- "<CHAT_ID>" "MESSAGE ID OF MESSAGE TO UNPIN"
 > ```
 
-### `--getuserpfp`
+#### `--getuserpfp`
 - Use this method to get a list of profile pictures for a user.
 > Example :
 > ```bash
@@ -118,35 +118,35 @@ All these methods are defined in [util.sh](https://github.com/noobyysauraj/teleg
 > ```
 
 
-### `--downloadfile`
+#### `--downloadfile`
 - USe this method to download a file.
 > Example :
 > ```bash
 > tg -- "<FILE ID>" "<OUTPUT FILE PATH WITH NAME AND EXTENSION>"
 > ```
 
-### `--ban`
+#### `--ban`
 - Use this method to ban a user.
 > Example :
 > ```bash
 > tg -- "<CHAT ID>" "<USER ID OF USER TO BAN>"
 > ```
 
-### `--unban`
+#### `--unban`
 - Use this method to unban a user.
 > Example :
 > ```bash
 > tg -- "<CHAT ID>" "<USER ID OF USER TO UNBAN>"
 > ```
 
-### `--sendaudiofile`
+#### `--sendaudiofile`
 - Use this method to send audio files, if you want Telegram clients to display them in the music player. Your audio must be in the .MP3 or .M4A format.
 > Example :
 > ```bash
 > tg -- "<CHAT ID>" "<PATH OF AUDIO FILE>" "<CAPTION (Optional)"
 > ```
 
-### `--sendvoicefile`
+#### `--sendvoicefile`
 - Use this method to send audio files, if you want Telegram clients to display the file as a playable voice message. For this to work, your audio must be in an .OGG file encoded with OPUS (other formats may be sent as Audio or Document).
 > Example :
 > ```bash
