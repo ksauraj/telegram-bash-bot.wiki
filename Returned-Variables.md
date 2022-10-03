@@ -1,5 +1,5 @@
 ## Stored Variables
-These are the variable stored with [Update Function](https://github.com/noobyysauraj/telegram_bash_bot/blob/cad053027990836c8d5730cc3f2f7a66dc912a8c/util.sh#L187), which is used to get Updates from the bot. So, we store all important variable returned by [Telegram Bot API Get Updates](https://core.telegram.org/bots/api#getting-updates).
+These are the variable stored by [Update Function](https://github.com/noobyysauraj/telegram_bash_bot/blob/cad053027990836c8d5730cc3f2f7a66dc912a8c/util.sh#L187), which is used to get Updates from the bot in the present chats. So, we store all important variable returned by [Telegram Bot API Get Updates](https://core.telegram.org/bots/api#getting-updates).
 
 ### 1. All DIfferent IDs
 
