@@ -2,6 +2,10 @@
 
 ### `--sendmsg`
 - Use this method to send text messages. On success, the sent Message is returned.
+> uses
+> ```bash
+> tg --sendmsg "CHAT_ID" 
+> ```
 
 ### `--sendmarkdownv2msg`
 - Same as `--sendmsg` but works with [Telegram Formatting options](https://core.telegram.org/bots/api#formatting-options) __MarkdownV2 style__.
