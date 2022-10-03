@@ -119,7 +119,7 @@ All these methods are defined in [util.sh](https://github.com/noobyysauraj/teleg
 
 
 #### `--downloadfile`
-- USe this method to download a file.
+- Use this method to download a file.
 > Example :
 > ```bash
 > tg --downloadfile "<FILE ID>" "<OUTPUT FILE PATH WITH NAME AND EXTENSION>"
